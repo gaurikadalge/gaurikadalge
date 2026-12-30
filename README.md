@@ -20,6 +20,19 @@ Proficient in **Python** for machine learning, model validation, and predictive 
 
 ---
 
+## 🌍 Open Source Contributions
+
+| Repository | PR | Status | Summary |
+|:---|:---|:---|:---|
+| [**academic-commercialization-agent**](https://github.com/shuxiachai/academic-commercialization-agent) | [`#1638`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1638) | Merged | Converted source units before comparing bounded claims (e.g., `0.5 V` vs `up to 500 mV`), keeping raw decimal checks intact. |
+| [**academic-commercialization-agent**](https://github.com/shuxiachai/academic-commercialization-agent) | [`#1640`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1640) | Merged | Fixed dash-range regex parsing when the upper end includes thousands commas (`1,000–2,500 cycles`). |
+| [**academic-commercialization-agent**](https://github.com/shuxiachai/academic-commercialization-agent) | [`#1651`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1651) | Merged | Normalized currency slash scales (`$10M/yr`, `$10 billion/year`) and `yr`/`year` units with case-preserving collision checks. |
+| [**academic-commercialization-agent**](https://github.com/shuxiachai/academic-commercialization-agent) | [`#1653`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1653) | Merged | Extended bound-qualifier matching for currencies, articles, and 9 phrases with `\b` word boundaries and a fixed 40-char trailing window. |
+| [**sympy/sympy**](https://github.com/sympy/sympy) *(Tier A)* | [`#32099`](https://github.com/sympy/sympy/pull/32099) | In review | Fixed `as_int(strict=False)` raising `OverflowError`/`TypeError` on infinities and `__int__`-only objects (`UM13`). |
+| [**sympy/sympy**](https://github.com/sympy/sympy) *(Tier A)* | [`#32116`](https://github.com/sympy/sympy/pull/32116) | In review | Hardened `sift(..., binary=True)` with `operator.index()` to reject negative keys, slices, and oversized ints (`UI21`). |
+
+---
+
 ## 🏆 Hackathons & Experience
 
 | Role / Honor | Event & Project | Overview & Contributions |
@@ -48,8 +61,8 @@ Proficient in **Python** for machine learning, model validation, and predictive 
 
 | Category | Technologies & Tools |
 |:---|:---|
-| **Languages** | `Python`, `C++`, `SQL`, `JavaScript`, `Bash` |
+| **Languages** | `Python`, `C++`, `TypeScript`, `SQL`, `JavaScript`, `Bash` |
 | **AI & Machine Learning** | `PyTorch`, `TensorFlow`, `Transformers`, `Scikit-Learn`, `NLP`, `OpenCV` |
-| **Engineering & Tools** | `Git & GitHub Actions`, `Streamlit`, `Docker`, `Linux`, `VS Code` |
+| **Engineering & Tools** | `Git & GitHub Actions`, `pytest`, `Ruff`, `Streamlit`, `Docker`, `Linux`, `VS Code` |
 | **Core CS & Systems** | `Data Structures & Algorithms`, `Object-Oriented Programming (OOP)`, `IoT Systems`, `PID Control` |
 | **Databases & Web** | `MySQL`, `Relational Schema Design`, `HTML5`, `CSS3` |
